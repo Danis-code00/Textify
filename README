@@ -1,0 +1,7 @@
+mongoose 
+express
+jsonwebtoken
+bcryptjs
+dotenv
+cookie-parser
+nodemon
